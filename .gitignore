@@ -1,2 +1,4 @@
+# Used to ignore vim additional files.
+
 *.un
 *.un~
